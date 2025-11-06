@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+PRODID:-//Veracity Training & Counselling//Bookings//EN
+BEGIN:VEVENT
+UID:youth-mhfa-refresher-online@vtac.life
+DTSTART;TZID=Australia/Sydney:20251209T110000
+DTEND;TZID=Australia/Sydney:20251209T160000
+SUMMARY:Youth Mental Health First Aid (MHFA)Refresher - Online
+DESCRIPTION:Delivered online by Jodie Davies of Veracity Training & Counselling.For more info go to www.vtac.life or call 0403 886 259.
+LOCATION:Online
+URL:https://zoom.us/j/4130455670?omn=95802449631
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
